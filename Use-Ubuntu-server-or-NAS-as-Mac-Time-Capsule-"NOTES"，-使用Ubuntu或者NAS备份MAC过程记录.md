@@ -22,5 +22,6 @@ This note is focusing on how to automatically attach the disk when you back to y
    This step is quite easy. If you don't know, Google it or checkout the following page.
    [http://www.gallaudet.edu/gallaudet-technology-services/knowledge-basefaqs/accesspassword/nas---apple-mac-os-x-tiger.html]
 
-### NOTE:  If you use link in requirements to config your Ubuntu server, the prefix will be "afp:" instead of "smb:"
+### NOTE:  If you use the link in requirements to config your Ubuntu server, the prefix will be "afp:" instead of "smb:"
 
+to be continued
