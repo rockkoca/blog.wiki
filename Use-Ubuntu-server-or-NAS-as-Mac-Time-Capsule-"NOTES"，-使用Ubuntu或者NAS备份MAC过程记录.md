@@ -24,4 +24,6 @@ This note is focusing on how to automatically attach the disk when you back to y
 
 ### NOTE:  If you use the link in requirements to config your Ubuntu server, the prefix will be "afp:" instead of "smb:"
 
-to be continued
+# Setup Time Machine
+  Please see the following link to create a Sparse_image. This is required by Time Machine.
+  http://www.makeuseof.com/tag/turn-nas-windows-share-time-machine-backup/
