@@ -1,6 +1,6 @@
 #Intro
-This note is focusing on how to automatically attach the disk when you back to your private network.
-这个笔记侧重于如何自动重新连接远程硬盘。
+I don't want to buy an Apple Time Capsule and don't want to plug in the USB driver everyday when I get home.
+So, I tried to find way to use other network storage to backup up my MacBook.
 
 #Requirements
 ###A remote network storage: Ubuntu server, NAS, or Windows shared folder. 
