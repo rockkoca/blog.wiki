@@ -19,8 +19,7 @@ This note is focusing on how to automatically attach the disk when you back to y
     I think everybody knows this.
 
 #Connect to Remote Storage
-   Checkout the following page.
+   This step is quite easy. If you don't know, Google it or checkout the following page.
    http://www.gallaudet.edu/gallaudet-technology-services/knowledge-basefaqs/accesspassword/nas---apple-mac-os-x-tiger.html
-
-
+  ###NOTE:  If you use above link to config your Ubuntu server, the prefix will be "afp:" instead of "smb:"
 
