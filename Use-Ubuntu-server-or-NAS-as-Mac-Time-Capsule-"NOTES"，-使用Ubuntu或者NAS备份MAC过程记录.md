@@ -19,6 +19,8 @@ This note is focusing on how to automatically attach the disk when you back to y
     I think everybody knows this.
 
 #Connect to Remote Storage
+   Checkout the following page.
+   http://www.gallaudet.edu/gallaudet-technology-services/knowledge-basefaqs/accesspassword/nas---apple-mac-os-x-tiger.html
 
 
 
